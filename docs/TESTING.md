@@ -4,6 +4,8 @@
 
 Environment: local PostgreSQL 16, Supabase Auth v2.180.0, PostgREST 13.0.4, Google Chrome. **Not** hosted Supabase.
 
+After the migrations were applied to the hosted project, its columns, constraints, functions, grants, policies and triggers matched the local database, and the index definitions differed only in how one schema name is printed. No application tests were run against it. `npm run test:db` needs the seed data loaded.
+
 | Command | Result |
 |---|---|
 | `npm run lint` | 0 errors, 1 warning (TanStack Table and React Compiler) |

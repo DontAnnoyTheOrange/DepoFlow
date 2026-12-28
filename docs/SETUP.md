@@ -34,6 +34,9 @@ In **SQL Editor**, run these files one at a time, in order. Paste the whole file
 1. `supabase/migrations/20261226000100_schema.sql`
 2. `supabase/migrations/20261226000200_rules_and_rls.sql`
 3. `supabase/migrations/20261226000300_functions.sql`
+4. `supabase/migrations/20261228000100_rls_performance.sql`
+
+The `DepoFlow` project (`jmsglhpppozuwnpazihm`) already has all four applied, so skip to step 5 for it.
 
 The second file enables Row Level Security, so there is no separate RLS step. Run each only once.
 
