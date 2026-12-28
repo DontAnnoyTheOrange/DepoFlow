@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Depot signage: teal-ink navigation, rail teal actions, one signal amber. */
+@theme {
+  --color-background: #f3f5f6;
+  --color-card: #ffffff;
+  --color-foreground: #13232a;
+  --color-muted: #e9eef0;
+  --color-muted-foreground: #52666e;
+  --color-border: #d6dee1;
+  --color-primary: #145a64;
+  --color-primary-hover: #0f474f;
+  --color-primary-foreground: #ffffff;
+  --color-signal: #f0ad2b;
+  --color-depot: #0f2a31;
+  --color-depot-soft: #1b3d46;
+  --color-destructive: #a93226;
+  --color-success: #21704a;
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Barlow Semi Condensed", "Barlow", ui-sans-serif, sans-serif;
+}
+
+@layer base {
+  body { @apply bg-background text-foreground font-sans antialiased; }
+  h1, h2, h3 { @apply font-display font-semibold; }
+  :focus-visible { outline: 2px solid var(--color-signal); outline-offset: 2px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
