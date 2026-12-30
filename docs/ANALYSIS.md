@@ -10,7 +10,8 @@
 
 - The `DepoFlow` repository was empty. Nothing to reuse, and nothing that could be broken.
 - The only Supabase project visible was **HarvestGo**, a different system. It was not touched.
-- 28 December: a new **DepoFlow** Supabase project (`jmsglhpppozuwnpazihm`, region eu-west-1) was connected and found empty. All four migrations are applied to it.
+- 28 December: a new **DepoFlow** Supabase project (region eu-west-1, Ireland) was connected, found empty and set up.
+- 31 December: replaced by **DepoFlow SG** (`idqnmznlixjzdpdosovy`, region ap-southeast-1, Singapore), with all four migrations applied. The Ireland project is paused.
 
 ## Gaps, conflicts and the decisions taken
 
@@ -61,7 +62,6 @@ These are defaults. Each needs the project owner's confirmation.
 ## Known limitations
 
 - The app has not been run against hosted Supabase or deployed to Vercel. Only the database structure and rules were compared there.
-- The hosted project is in Ireland (eu-west-1); a region closer to the Philippines would respond faster.
 - No email or push reminders, and no self-service password reset.
 - Dropdowns list up to 1,000 records. The pipeline shows up to 300 deals; detail pages show up to 100 related records and 50 activities.
 - Cards cannot be manually ordered within a pipeline column.
